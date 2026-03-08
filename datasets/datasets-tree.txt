@@ -1,0 +1,100 @@
+|
+|
+###############################
+#                             #
+#       FAQAT MIQDORIY:       #
+#                             #
+###############################
+|
+|---- it-bo'ri-------|
+                     |- obyektlar soni: 42 ta
+                     |- alomatlar soni: 7 ta
+                        - miqdoriy: 6 ta
+                        - nominal : 1 ta
+                        - sinflar : 2 ta
+|
+|---- gipertoniya ---|
+                     |- obyektlar soni: 147 ta
+                     |- alomatlar soni: 30 ta
+                        - miqdoriy: 29 ta
+                        - nominal : 1 ta
+                        - sinflar : 2 ta
+|
+|---- TCGA_LUAD -----|
+                     |- obyektlar soni: 589    ta
+                     |- alomatlar soni: 57773  ta
+                        - miqdoriy: 57772  ta
+                        - nominal : 1      ta
+                        - sinflar : 2      ta
+|
+|---- iris ----------|
+                     |- obyektlar soni: 147 ta
+                     |- alomatlar soni: 5 ta
+                        - miqdoriy: 4 ta
+                        - nominal : 1 ta
+                        - sinflar : 3 ta
+|
+|---- gepatit -------|
+                     |- obyektlar soni: 268 ta
+                     |- alomatlar soni: 19  ta
+                        - miqdoriy: 18 ta
+                        - nominal : 1  ta
+                        - sinflar : 3  ta
+|
+|-- wine_quality ----|
+                     |- obyektlar soni: qizil vino: 1359 ta, oq vino: 3961 ta
+                     |- alomatlar soni: 12  ta
+                        - miqdoriy: 11 ta
+                        - nominal : 1  ta
+                        - sinflar : 10 ta
+|
+|
+###############################
+#                             #
+#       FAQAT NOMINAL:        #
+#                             #
+###############################
+|
+|
+|---- uzbek_koreys --|
+                     |- obyektlar soni: 100 ta
+                     |- alomatlar soni: 25  ta
+                        - miqdoriy: 0  ta
+                        - nominal : 25 ta
+                        - sinflar : 2  ta
+|
+|- molecular_biology |
+                     |- obyektlar soni: 106 ta
+                     |- alomatlar soni: 58  ta
+                        - miqdoriy: 0  ta
+                        - nominal : 58 ta
+                        - sinflar : 2  ta
+|
+|
+###############################
+#                             #
+#           ARALASH:          #
+#                             #
+###############################
+|
+|
+|---- german --------|
+                     |- obyektlar soni: 1000 ta
+                     |- alomatlar soni: 21 ta
+                        - miqdoriy: 7 ta
+                        - nominal : 14 ta
+                        - sinflar : 2 ta                   
+|
+|---- ionosfera -----|
+                     |- obyektlar soni: 350 ta
+                     |- alomatlar soni: 34 ta
+                        - miqdoriy: 32 ta
+                        - nominal : 2 ta
+                        - sinflar : 2 ta
+|
+|
+|
+|
+|
+|
+|

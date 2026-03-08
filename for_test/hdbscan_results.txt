@@ -1,0 +1,650 @@
+min_cluster_size: 	5 
+min_samples: 		3 
+claster nomlari: 	[-1  0  1  2  3  4]
+claster obj soni: 	[ 214   16    7   11   11 1340]
+--------------------------------
+min_cluster_size: 	5 
+min_samples: 		4 
+claster nomlari: 	[-1  0  1  2  3  4]
+claster obj soni: 	[ 206   15    7    9    9 1353]
+--------------------------------
+min_cluster_size: 	5 
+min_samples: 		5 
+claster nomlari: 	[-1  0  1  2  3  4]
+claster obj soni: 	[ 229   15    6    6    9 1334]
+--------------------------------
+min_cluster_size: 	5 
+min_samples: 		6 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  58   15 1526]
+--------------------------------
+min_cluster_size: 	5 
+min_samples: 		7 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  59   14 1526]
+--------------------------------
+min_cluster_size: 	5 
+min_samples: 		8 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  61   15 1523]
+--------------------------------
+min_cluster_size: 	5 
+min_samples: 		9 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  61   15 1523]
+--------------------------------
+min_cluster_size: 	5 
+min_samples: 		10 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  62   14 1523]
+--------------------------------
+min_cluster_size: 	5 
+min_samples: 		11 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  64   15 1520]
+--------------------------------
+min_cluster_size: 	5 
+min_samples: 		12 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  64   15 1520]
+--------------------------------
+min_cluster_size: 	5 
+min_samples: 		13 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  64   15 1520]
+--------------------------------
+min_cluster_size: 	5 
+min_samples: 		14 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  61   14 1524]
+--------------------------------
+min_cluster_size: 	5 
+min_samples: 		15 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  63   12 1524]
+--------------------------------
+min_cluster_size: 	10 
+min_samples: 		3 
+claster nomlari: 	[-1  0  1  2  3]
+claster obj soni: 	[ 221   16   11   11 1340]
+--------------------------------
+min_cluster_size: 	10 
+min_samples: 		4 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  66 1518   15]
+--------------------------------
+min_cluster_size: 	10 
+min_samples: 		5 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  67   15 1517]
+--------------------------------
+min_cluster_size: 	10 
+min_samples: 		6 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  58   15 1526]
+--------------------------------
+min_cluster_size: 	10 
+min_samples: 		7 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  59   14 1526]
+--------------------------------
+min_cluster_size: 	10 
+min_samples: 		8 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  61   15 1523]
+--------------------------------
+min_cluster_size: 	10 
+min_samples: 		9 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  61   15 1523]
+--------------------------------
+min_cluster_size: 	10 
+min_samples: 		10 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  62   14 1523]
+--------------------------------
+min_cluster_size: 	10 
+min_samples: 		11 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  64   15 1520]
+--------------------------------
+min_cluster_size: 	10 
+min_samples: 		12 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  64   15 1520]
+--------------------------------
+min_cluster_size: 	10 
+min_samples: 		13 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  64   15 1520]
+--------------------------------
+min_cluster_size: 	10 
+min_samples: 		14 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  61   14 1524]
+--------------------------------
+min_cluster_size: 	10 
+min_samples: 		15 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  63   12 1524]
+--------------------------------
+min_cluster_size: 	15 
+min_samples: 		3 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  59   16 1524]
+--------------------------------
+min_cluster_size: 	15 
+min_samples: 		4 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  66 1518   15]
+--------------------------------
+min_cluster_size: 	15 
+min_samples: 		5 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  67   15 1517]
+--------------------------------
+min_cluster_size: 	15 
+min_samples: 		6 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  58   15 1526]
+--------------------------------
+min_cluster_size: 	15 
+min_samples: 		7 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[987  46 566]
+--------------------------------
+min_cluster_size: 	15 
+min_samples: 		8 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  61   15 1523]
+--------------------------------
+min_cluster_size: 	15 
+min_samples: 		9 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  61   15 1523]
+--------------------------------
+min_cluster_size: 	15 
+min_samples: 		10 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1132   29  438]
+--------------------------------
+min_cluster_size: 	15 
+min_samples: 		11 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  64   15 1520]
+--------------------------------
+min_cluster_size: 	15 
+min_samples: 		12 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  64   15 1520]
+--------------------------------
+min_cluster_size: 	15 
+min_samples: 		13 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[  64   15 1520]
+--------------------------------
+min_cluster_size: 	15 
+min_samples: 		14 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1488   44   67]
+--------------------------------
+min_cluster_size: 	15 
+min_samples: 		15 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1230   16  353]
+--------------------------------
+min_cluster_size: 	20 
+min_samples: 		3 
+claster nomlari: 	[-1  0  1  2]
+claster obj soni: 	[848  25  69 657]
+--------------------------------
+min_cluster_size: 	20 
+min_samples: 		4 
+claster nomlari: 	[-1  0  1  2]
+claster obj soni: 	[940  28  57 574]
+--------------------------------
+min_cluster_size: 	20 
+min_samples: 		5 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[958  52 589]
+--------------------------------
+min_cluster_size: 	20 
+min_samples: 		6 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1028   35  536]
+--------------------------------
+min_cluster_size: 	20 
+min_samples: 		7 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[987  46 566]
+--------------------------------
+min_cluster_size: 	20 
+min_samples: 		8 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1039   42  518]
+--------------------------------
+min_cluster_size: 	20 
+min_samples: 		9 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1088   33  478]
+--------------------------------
+min_cluster_size: 	20 
+min_samples: 		10 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1132   29  438]
+--------------------------------
+min_cluster_size: 	20 
+min_samples: 		11 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1162   23  414]
+--------------------------------
+min_cluster_size: 	20 
+min_samples: 		12 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1183   23  393]
+--------------------------------
+min_cluster_size: 	20 
+min_samples: 		13 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1218  360   21]
+--------------------------------
+min_cluster_size: 	20 
+min_samples: 		14 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1488   44   67]
+--------------------------------
+min_cluster_size: 	20 
+min_samples: 		15 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1512   39   48]
+--------------------------------
+min_cluster_size: 	25 
+min_samples: 		3 
+claster nomlari: 	[-1  0  1  2]
+claster obj soni: 	[848  25  69 657]
+--------------------------------
+min_cluster_size: 	25 
+min_samples: 		4 
+claster nomlari: 	[-1  0  1  2]
+claster obj soni: 	[940  28  57 574]
+--------------------------------
+min_cluster_size: 	25 
+min_samples: 		5 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[958  52 589]
+--------------------------------
+min_cluster_size: 	25 
+min_samples: 		6 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1028   35  536]
+--------------------------------
+min_cluster_size: 	25 
+min_samples: 		7 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[987  46 566]
+--------------------------------
+min_cluster_size: 	25 
+min_samples: 		8 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1039   42  518]
+--------------------------------
+min_cluster_size: 	25 
+min_samples: 		9 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1088   33  478]
+--------------------------------
+min_cluster_size: 	25 
+min_samples: 		10 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1132   29  438]
+--------------------------------
+min_cluster_size: 	25 
+min_samples: 		11 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1427   76   96]
+--------------------------------
+min_cluster_size: 	25 
+min_samples: 		12 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1451   62   86]
+--------------------------------
+min_cluster_size: 	25 
+min_samples: 		13 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1470   55   74]
+--------------------------------
+min_cluster_size: 	25 
+min_samples: 		14 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1488   44   67]
+--------------------------------
+min_cluster_size: 	25 
+min_samples: 		15 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1512   39   48]
+--------------------------------
+min_cluster_size: 	30 
+min_samples: 		3 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[873  69 657]
+--------------------------------
+min_cluster_size: 	30 
+min_samples: 		4 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[968  57 574]
+--------------------------------
+min_cluster_size: 	30 
+min_samples: 		5 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[958  52 589]
+--------------------------------
+min_cluster_size: 	30 
+min_samples: 		6 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1028   35  536]
+--------------------------------
+min_cluster_size: 	30 
+min_samples: 		7 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[987  46 566]
+--------------------------------
+min_cluster_size: 	30 
+min_samples: 		8 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1039   42  518]
+--------------------------------
+min_cluster_size: 	30 
+min_samples: 		9 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1088   33  478]
+--------------------------------
+min_cluster_size: 	30 
+min_samples: 		10 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1453   74   72]
+--------------------------------
+min_cluster_size: 	30 
+min_samples: 		11 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1427   76   96]
+--------------------------------
+min_cluster_size: 	30 
+min_samples: 		12 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1451   62   86]
+--------------------------------
+min_cluster_size: 	30 
+min_samples: 		13 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1470   55   74]
+--------------------------------
+min_cluster_size: 	30 
+min_samples: 		14 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1488   44   67]
+--------------------------------
+min_cluster_size: 	30 
+min_samples: 		15 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1512   39   48]
+--------------------------------
+min_cluster_size: 	35 
+min_samples: 		3 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[873  69 657]
+--------------------------------
+min_cluster_size: 	35 
+min_samples: 		4 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[968  57 574]
+--------------------------------
+min_cluster_size: 	35 
+min_samples: 		5 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[958  52 589]
+--------------------------------
+min_cluster_size: 	35 
+min_samples: 		6 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1028   35  536]
+--------------------------------
+min_cluster_size: 	35 
+min_samples: 		7 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[987  46 566]
+--------------------------------
+min_cluster_size: 	35 
+min_samples: 		8 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1039   42  518]
+--------------------------------
+min_cluster_size: 	35 
+min_samples: 		9 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1455   73   71]
+--------------------------------
+min_cluster_size: 	35 
+min_samples: 		10 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1453   74   72]
+--------------------------------
+min_cluster_size: 	35 
+min_samples: 		11 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1427   76   96]
+--------------------------------
+min_cluster_size: 	35 
+min_samples: 		12 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1451   62   86]
+--------------------------------
+min_cluster_size: 	35 
+min_samples: 		13 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1470   55   74]
+--------------------------------
+min_cluster_size: 	35 
+min_samples: 		14 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1488   44   67]
+--------------------------------
+min_cluster_size: 	35 
+min_samples: 		15 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1512   39   48]
+--------------------------------
+min_cluster_size: 	40 
+min_samples: 		3 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[873  69 657]
+--------------------------------
+min_cluster_size: 	40 
+min_samples: 		4 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[968  57 574]
+--------------------------------
+min_cluster_size: 	40 
+min_samples: 		5 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[958  52 589]
+--------------------------------
+min_cluster_size: 	40 
+min_samples: 		6 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1320  113  166]
+--------------------------------
+min_cluster_size: 	40 
+min_samples: 		7 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[987  46 566]
+--------------------------------
+min_cluster_size: 	40 
+min_samples: 		8 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1039   42  518]
+--------------------------------
+min_cluster_size: 	40 
+min_samples: 		9 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1455   73   71]
+--------------------------------
+min_cluster_size: 	40 
+min_samples: 		10 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1453   74   72]
+--------------------------------
+min_cluster_size: 	40 
+min_samples: 		11 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1427   76   96]
+--------------------------------
+min_cluster_size: 	40 
+min_samples: 		12 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1451   62   86]
+--------------------------------
+min_cluster_size: 	40 
+min_samples: 		13 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1470   55   74]
+--------------------------------
+min_cluster_size: 	40 
+min_samples: 		14 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1488   44   67]
+--------------------------------
+min_cluster_size: 	40 
+min_samples: 		15 
+claster nomlari: 	[-1]
+claster obj soni: 	[1599]
+--------------------------------
+min_cluster_size: 	45 
+min_samples: 		3 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[873  69 657]
+--------------------------------
+min_cluster_size: 	45 
+min_samples: 		4 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[968  57 574]
+--------------------------------
+min_cluster_size: 	45 
+min_samples: 		5 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[958  52 589]
+--------------------------------
+min_cluster_size: 	45 
+min_samples: 		6 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1320  113  166]
+--------------------------------
+min_cluster_size: 	45 
+min_samples: 		7 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[987  46 566]
+--------------------------------
+min_cluster_size: 	45 
+min_samples: 		8 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1402   84  113]
+--------------------------------
+min_cluster_size: 	45 
+min_samples: 		9 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1455   73   71]
+--------------------------------
+min_cluster_size: 	45 
+min_samples: 		10 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1453   74   72]
+--------------------------------
+min_cluster_size: 	45 
+min_samples: 		11 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1427   76   96]
+--------------------------------
+min_cluster_size: 	45 
+min_samples: 		12 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1451   62   86]
+--------------------------------
+min_cluster_size: 	45 
+min_samples: 		13 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1470   55   74]
+--------------------------------
+min_cluster_size: 	45 
+min_samples: 		14 
+claster nomlari: 	[-1]
+claster obj soni: 	[1599]
+--------------------------------
+min_cluster_size: 	45 
+min_samples: 		15 
+claster nomlari: 	[-1]
+claster obj soni: 	[1599]
+--------------------------------
+min_cluster_size: 	50 
+min_samples: 		3 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[873  69 657]
+--------------------------------
+min_cluster_size: 	50 
+min_samples: 		4 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[968  57 574]
+--------------------------------
+min_cluster_size: 	50 
+min_samples: 		5 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[958  52 589]
+--------------------------------
+min_cluster_size: 	50 
+min_samples: 		6 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1320  113  166]
+--------------------------------
+min_cluster_size: 	50 
+min_samples: 		7 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1365   95  139]
+--------------------------------
+min_cluster_size: 	50 
+min_samples: 		8 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1402   84  113]
+--------------------------------
+min_cluster_size: 	50 
+min_samples: 		9 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1455   73   71]
+--------------------------------
+min_cluster_size: 	50 
+min_samples: 		10 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1453   74   72]
+--------------------------------
+min_cluster_size: 	50 
+min_samples: 		11 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1427   76   96]
+--------------------------------
+min_cluster_size: 	50 
+min_samples: 		12 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1451   62   86]
+--------------------------------
+min_cluster_size: 	50 
+min_samples: 		13 
+claster nomlari: 	[-1  0  1]
+claster obj soni: 	[1470   55   74]
+--------------------------------
+min_cluster_size: 	50 
+min_samples: 		14 
+claster nomlari: 	[-1]
+claster obj soni: 	[1599]
+--------------------------------
+min_cluster_size: 	50 
+min_samples: 		15 
+claster nomlari: 	[-1]
+claster obj soni: 	[1599]
+--------------------------------
